@@ -112,6 +112,7 @@ This repository contains my solutions to LeetCode coding problems, primarily in 
 | [0202-happy-number](https://github.com/Shubhx449/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Shubhx449/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/Shubhx449/Leetcode/tree/master/0290-word-pattern) |
+| [0460-lfu-cache](https://github.com/Shubhx449/Leetcode/tree/master/0460-lfu-cache) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shubhx449/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/Shubhx449/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Shubhx449/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -355,6 +356,7 @@ This repository contains my solutions to LeetCode coding problems, primarily in 
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Shubhx449/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0138-copy-list-with-random-pointer](https://github.com/Shubhx449/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
+| [0460-lfu-cache](https://github.com/Shubhx449/Leetcode/tree/master/0460-lfu-cache) |
 | [0707-design-linked-list](https://github.com/Shubhx449/Leetcode/tree/master/0707-design-linked-list) |
 | [2326-spiral-matrix-iv](https://github.com/Shubhx449/Leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Recursion
@@ -375,6 +377,7 @@ This repository contains my solutions to LeetCode coding problems, primarily in 
 ## Design
 |  |
 | ------- |
+| [0460-lfu-cache](https://github.com/Shubhx449/Leetcode/tree/master/0460-lfu-cache) |
 | [0707-design-linked-list](https://github.com/Shubhx449/Leetcode/tree/master/0707-design-linked-list) |
 ## Stack
 |  |
@@ -429,4 +432,8 @@ This repository contains my solutions to LeetCode coding problems, primarily in 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shubhx449/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/Shubhx449/Leetcode/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
